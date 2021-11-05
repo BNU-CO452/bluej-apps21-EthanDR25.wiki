@@ -1,0 +1,1 @@
+[Link to first screenshot of Testing Stage 1](https://github.com/BNU-CO452/bluej-apps21-EthanDR25/blob/c0546900ac3e003faf08da5f25b9f540e7ec29eb/app212-grades/tests/App%202%20Testing%20Stage%201%20Screenshot%20-%20Ethan%20Dias-Richards.png)
