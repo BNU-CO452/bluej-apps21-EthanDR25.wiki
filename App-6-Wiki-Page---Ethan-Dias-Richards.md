@@ -12,4 +12,5 @@ In this game the player is a delivery driver who must successfully deliver packa
 * Add an option which allows the player to refill the delivery van after 5 customers have had their packages delivered
 * Add an option to back to the warehouse
 * Create a method which increases the amount of fuel and one which doesn't allow you to increase your fuel if your funds are below a certain number
-* Create a method which allows the player to go to the warehouse 
+* Add the option to go to the warehouse to the menu options
+* 
