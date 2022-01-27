@@ -19,4 +19,11 @@ In this game the player is a delivery driver who must successfully deliver packa
 
 ## Class Diagram
 
-## Evaluation
+## Application Evaluation
+This game was a package delivery where users have to deliver packages.
+However, there are ways in which the game could have been improved such as the following:
+* One improvement which could have been made to this app could have been to create an arraylist full of items which are available to pick up
+* the game could have had an arraylist full of addresses instead of specific addresses
+* the concept of the game could have been improved by adding more locations
+* one way in which the game could have been improved is if an arraylist for the location class was made for every address where a package has been delivered, and every time a package was delivered, the arraylist would add the instance of the location class (the address) to the arraylist
+* one way in which this game could have been improved is if a hashmap was made, where the key represented the product someone has purchased, and the value representing the address which a specific product needs to be delivered to.
