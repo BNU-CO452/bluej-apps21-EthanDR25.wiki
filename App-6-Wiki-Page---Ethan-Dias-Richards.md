@@ -18,7 +18,6 @@ In this game the player is a delivery driver who must successfully deliver packa
 ## Map Diagram
 
 ![](https://github.com/BNU-CO452/bluej-apps21-EthanDR25/blob/fc5615e4fba1c311a41095f020856c6f1eacd6c1/app216-zuul/Map%20Diagram.jpg)
-## Class Diagram
 
 ## Use Case Diagram
 
