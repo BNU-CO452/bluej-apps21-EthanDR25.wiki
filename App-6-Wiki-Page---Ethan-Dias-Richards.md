@@ -14,11 +14,18 @@ In this game the player is a delivery driver who must successfully deliver packa
 * Add the option to go to the warehouse to the menu options
 
 ## Blackbox Testing
-
+![](https://github.com/BNU-CO452/bluej-apps21-EthanDR25/blob/fc5615e4fba1c311a41095f020856c6f1eacd6c1/app216-zuul/Blackbox%20Tests.jpg)
 ## Map Diagram
 
+![](https://github.com/BNU-CO452/bluej-apps21-EthanDR25/blob/fc5615e4fba1c311a41095f020856c6f1eacd6c1/app216-zuul/Map%20Diagram.jpg)
 ## Class Diagram
 
+## Use Case Diagram
+
+![](https://github.com/BNU-CO452/bluej-apps21-EthanDR25/blob/fc5615e4fba1c311a41095f020856c6f1eacd6c1/app216-zuul/Use%20Case%20Diagram.jpg)
+
+## Screenshot
+![](https://github.com/BNU-CO452/bluej-apps21-EthanDR25/blob/fc5615e4fba1c311a41095f020856c6f1eacd6c1/app216-zuul/App%206%20Screenshot.jpg)
 ## Application Evaluation
 This game was a package delivery where users have to deliver packages.
 However, there are ways in which the game could have been improved such as the following:
